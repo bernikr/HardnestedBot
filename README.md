@@ -14,7 +14,7 @@ Using docker compose:
 ```yaml
 services:
   hardnestedbot:
-    image: ghcr.io/bernikr/hardnestedbot:0.3.11
+    image: ghcr.io/bernikr/hardnestedbot:0.3.12
     restart: always
     volumes:
       - data:/app/data

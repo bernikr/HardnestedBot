@@ -4,7 +4,7 @@
 
 [project]
 name = "hardnestedbot"
-version = "0.3.11"
+version = "0.3.12"
 description = "Telegram bot for Flipper Hardnested Recovery on the go "
 readme = "README.md"
 requires-python = "==3.15.*"
